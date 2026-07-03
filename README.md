@@ -28,7 +28,7 @@ A study coach for the Anthropic **Claude Certified Architect – Foundations (CC
 From the GitHub marketplace (this repo doubles as its own marketplace):
 
 ```
-/plugin marketplace add maludb/learn-claude
+/plugin marketplace add mgubuan/learn-claude
 /plugin install learn-claude@learn-claude
 ```
 
